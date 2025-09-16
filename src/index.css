@@ -1,0 +1,217 @@
+/* Import google fontes - MontserratS */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* Estilos globais */
+body {
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    min-height: 100vh;
+    background: #ff5c00;
+}
+
+/* Estilos do formulário */
+#root{
+    width: 100%;
+    padding: 0 0.6rem;
+}
+
+/* Container do formulário de login */
+.login-container{
+    border-radius: 0.5rem;
+    padding: 2rem 1.5rem;
+    background: #fff;
+    box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.1);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.login-container .form-title{
+    text-align: center;
+    font-size: 1.37rem;
+    font-weight: 600;
+    margin-bottom: 1.87rem;
+    color: #333;
+}
+
+/* Container dos botões de login social */
+.login-container .social-login{
+    display: flex;
+    gap: 1.31rem; /* espaçamento entre os botões */
+}
+/* Título do formulário */
+.login-container h2{
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    color: #333;
+    text-align: center;
+}
+
+/* Estilos dos campos de entrada */
+.social-login .social-button {
+    display: flex;
+    width: 100%;
+    gap: 0.81rem;
+    cursor: pointer;
+    font-size: 1rem;
+    padding: 0.81rem;
+    align-items: center;
+    border-radius: 0.31rem;
+    justify-content: center;
+    border: 1px solid #ccc;
+    transition: all 0.3s ease;
+}
+
+.social-login .social-button:hover{
+    background: #f0f0f0;
+    border-color:#ff5c00;
+}
+
+/* Adicione ou ajuste no seu CSS */
+.social-login .social-button .social-icon {
+    width: 24px;
+    height: 24px;
+    margin-right: 8px; /* opcional, para espaçamento entre ícone e texto */
+    vertical-align: middle;
+}
+
+/* Separador */
+.login-container .separador{
+    margin: 1.5rem 0;
+    text-align:center;
+    position: relative;
+}
+
+/* Linha horizontal com texto centralizado */
+.login-container .separador span{
+    position: relative;
+    z-index: 1; /* para ficar acima da linha */
+    background: #fff;
+    padding: 0 0.9rem;
+    font-size: 1.06rem;
+    font-weight: 500;
+}
+
+/* Linha horizontal */
+.login-container .separador::after{
+    position: absolute;
+    content: ""; /* Linha horizontal */
+    left: 0;
+    top: 50%;
+    width: 100%;
+    height: 1px;
+    background: #dda713;
+}
+
+/* Formulário de login */
+.login-form .input-Wrapper{
+    height: 54px;
+    width:100%;
+    position: relative;
+    margin-bottom: 1.5rem;
+}
+
+/* Ícone dentro do campo de entrada */
+.login-form .input-Wrapper .input-field{
+    height: 100%;
+    width: 100%;
+    outline: none;
+    font-size: 1.06rem;
+    border-radius: 0.31rem;
+    border: 1px solid #dda713;
+    padding: 0 1.25rem 0 3.12rem;
+}
+
+/* Ícone dentro do campo de entrada */
+.login-form .input-Wrapper i{
+    color: #ff5c00;
+    position:absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    transition: 0.3s ease;
+}
+
+.login-form .input-Wrapper i:not(.eye-icon)/* Ícone dentro do campo de entrada */
+{
+    left: 0.9rem;
+    pointer-events: none;
+}
+
+/* Efeito de foco no campo de entrada */
+.login-form .input-Wrapper .input-field:focus ~ i:not(.eye-icon){
+    color: #ff5c00;
+    transform: translateY(-50%) scale(1.2);
+}
+
+.login-form .input-Wrapper .eye-icon{
+    font-size: 1.12rem;
+    right: 0.9rem;
+    cursor: pointer;
+    display: none;
+}
+
+.login-form .input-Wrapper .input-field:valid ~ i.eye-icon{
+    display: block;
+}
+
+.login-form .input-Wrapper .input-field:focus ~ i:not(.eye-icon){
+    display: none;
+}
+
+/* Link de recuperação de senha */
+.login-form .forgot-pass-link{
+    display: block;
+    margin-top: 1rem;
+    font-size: 1rem;
+    color: #ff5c00;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.login-form .forgot-pass-link:hover{
+    color: #dda713;
+}
+
+/* Botão de login */
+.login-form .login-button{
+    width: 100%;
+    padding: 0.81rem;
+    font-size: 1.12rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 0.31rem;
+    background: #ff5c00;
+    color: #fff;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    margin-top: 2.5rem;
+}
+
+/* Efeito hover no botão de login */
+.login-form .login-button:hover{
+    background: #dda713;
+}
+
+.login-container .signup-text{
+    text-align: center;
+    margin-top: 1.5rem;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.login-container a {
+    color: #ff5c00;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.login-container a:hover {
+    text-decoration: underline;
+}   
